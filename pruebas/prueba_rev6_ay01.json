@@ -1,0 +1,35 @@
+{
+ "archivo": "prueba_rev6_ay01.mp4",
+ "titulo": "Prompts: haz que la IA te pregunte antes de responder",
+ "tema": "Que la IA te haga preguntas antes de responder: 5 pasos (objetivo en una frase, pedir preguntas primero, límite de cinco en lista numerada, responder con datos concretos, revisar el plan y pedir un cambio puntual) + prompt del cumpleaños sorpresa",
+ "categoria": "Prompts",
+ "duracion_s": 74.1,
+ "qc": {
+  "resultado": "PASS",
+  "loudness_lufs": -14.0,
+  "pico_real_dbtp": -1.9,
+  "asr_wer_voz": 0.0,
+  "asr_wer_mp4": 0.005,
+  "voz": "Supertonic 3 sid 7, velocidad 0.95, frase entera",
+  "musica": "jazz_futu.mp3",
+  "formato": "1080x1920, 30 fps, H.264 high yuv420p CRF 18, BT.709, AAC 192k 48 kHz"
+ },
+ "mejoras": [
+  "Mascota refinada con la misma ficha (medidas y colores): brazos de 2 segmentos con IK, rótulas en hombros y codos, manos con forma (abierta, señalando, puño, pulgar), degradados, luz de borde, especulares, vidrio en la pantalla y sombra de contacto",
+  "Actuación: 24 poses (señalar a tarjeta/texto, saludar, presentar, sorpresa, confusión, festejo, explicar, mirar, inclinar la cabeza, uy ante un error, aprobar) con anticipación, arcos, overshoot, follow-through de cabeza y antena, gestos al hablar según la voz y parpadeo al cambiar de expresión; ~45 beats ligados a palabras",
+  "Mascota más presente (0,34–0,46 en escenas explicativas, 0,55–0,74 en intro, mini-gancho y cierre) y cambiando de lugar según la composición",
+  "Componentes de interfaz reutilizables con profundidad: teléfono, portátil, chat con burbujas que crecen y 'escribiendo…', barra de escritura con botón que se presiona, casillas con check animado, tarjetas de papel con canto, panel, sello, flecha curva, confeti e íconos con volumen",
+  "2.5D: giro en perspectiva del teléfono (antes/después) y de las tarjetas, fondo por capas con parallax (luces, anillos, grilla, bokeh, piso en perspectiva, viñeta), sombras proyectadas y foco en el mini-gancho",
+  "Tipografía cinética: palabras con máscara de revelado escalonado y marcador amarillo sincronizado con la palabra narrada; tipeo palabra por palabra",
+  "Transiciones variadas y ≤0,36 s: iris desde la mascota, push, wipe diagonal con borde luminoso, zoom y lift; la mascota viaja entre escenas durante la transición",
+  "Motor versionado en shorts-assets/src/ayudante_rev6_common/ (scene.js sigue como estructura principal; nuevos actor.js, kit.js, ui.js) con LEEME; sin dependencias nuevas"
+ ],
+ "pendientes": [
+  "Probar el prompt a mano en Claude (en el contenedor no se puede)",
+  "No hay morphing real entre elementos de escenas distintas (la continuidad la dan la mascota, el iris y el giro del teléfono)",
+  "La 'perspectiva' es simulada en 2D (escala + cizalla), sin rotaciones 3D verdaderas",
+  "Squash and stretch solo sutil en el cuerpo; la mascota no tiene piernas ni desplazamientos caminando (fiel a la ficha)",
+  "En la escena del prompt (11 s) la mascota queda chica arriba a la derecha para no tapar el texto",
+  "Falta que el usuario evalúe si el motor rev6 reemplaza al de src/ayudante/ (la rutina diaria sigue con el rev5)"
+ ]
+}
