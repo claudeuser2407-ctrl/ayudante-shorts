@@ -5,5 +5,12 @@
     "titulo": "Error común con la IA: pedir todo de una vez (y cómo evitarlo)",
     "descripcion": "Aprende a dividir una tarea grande en pasos para que la IA te dé mejores resultados: primero el índice, después una parte a la vez. Al final tienes el prompt para copiar. #IA #Prompts #Productividad",
     "redes": "YouTube + Facebook + Instagram"
+  },
+  {
+    "archivo": "ayudante_22.mp4",
+    "hora": "19:00",
+    "titulo": "Errores de código con IA: 5 claves para que te ayude a arreglarlos",
+    "descripcion": "Aprende qué pegarle a la IA cuando tu código falla para que te explique la causa y te dé el arreglo. Al final tienes el prompt completo para copiar. #IA #Programacion #Python",
+    "redes": "YouTube + Facebook + Instagram"
   }
 ]
